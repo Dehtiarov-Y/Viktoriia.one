@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Viktoriia DEHTIAROVA | Graphic Design</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+</head>
+
+<body>
+
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="img/logo.png" alt="V Design Logo">
+            </div>
+
+            <nav class="main-nav">
+                <ul class="nav-links">
+                    <li><a href="#about" data-key="nav_about">About</a></li>
+                    <li><a href="#portfolio" data-key="nav_works">Works</a></li>
+                    <li><a href="#contact" class="btn-contact" data-key="nav_contact">Contact</a></li>
+                </ul>
+
+                <div class="nav-separator"></div>
+
+                <div class="lang-switch">
+                    <button class="lang-btn active" onclick="setLanguage('en')">EN</button>
+                    <span class="divider">/</span> <button class="lang-btn" onclick="setLanguage('fr')">FR</button>
+                    <span class="divider">/</span>
+                    <button class="lang-btn" onclick="setLanguage('ua')">UA</button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="container hero-content">
+
+            <div class="profile-photo-container">
+                <img src="img/Viktoriia-DEHTIAROVA.png" alt="Viktoriia Dehtiarova" class="profile-img">
+            </div>
+            <span class="subtitle fade-in" data-key="hero_subtitle">Graphic Designer</span>
+            <h1 class="fade-in delay-1">Viktoriia<br>DEHTIAROVA</h1>
+
+            <div class="info-badges fade-in delay-2">
+                <div class="badge">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span data-key="badge_location">Alsace, France | From Ukraine</span>
+                </div>
+                <div class="badge">
+                    <i class="fa-solid fa-wine-glass"></i>
+                    <span data-key="badge_wine">Wine Marketing</span>
+                </div>
+            </div>
+
+            <div class="skills-list fade-in delay-3">
+                <span data-key="skill_print">Print & Web</span>
+                <span class="dot">•</span>
+                <span data-key="skill_photos">Photos</span>
+                <span class="dot">•</span>
+                <span data-key="skill_montage">Montages</span>
+            </div>
+
+            <div class="social-links fade-in delay-4">
+                <a href="https://www.instagram.com/vdesign.one/" target="_blank"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://www.linkedin.com/in/viktoriia-dehtiarova/" target="_blank"><i
+                        class="fa-brands fa-linkedin-in"></i></a>
+                <a href="https://t.me/id479730387" target="_blank"><i class="fa-brands fa-telegram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio-section">
+        <div class="container">
+            <h2 class="section-title reveal" data-key="portfolio_title">Portfolio Categories</h2>
+            <div class="gallery-grid">
+
+                <a href="wine.html" class="category-card reveal">
+                    <img src="img/wine.png" alt="Wine Labels">
+                    <div class="category-overlay">
+                        <i class="fa-solid fa-wine-bottle"></i>
+                        <h3 data-key="cat_wine_title">Wine Labels</h3>
+                        <p data-key="cat_wine_desc">Design for bottles & branding</p>
+                    </div>
+                </a>
+
+                <a href="photo.html" class="category-card reveal delay-1">
+                    <img src="img/photo.png" alt="Photography">
+                    <div class="category-overlay">
+                        <i class="fa-solid fa-camera-retro"></i>
+                        <h3 data-key="cat_photo_title">Photography</h3>
+                        <p data-key="cat_photo_desc">Atmospheric shots & editing</p>
+                    </div>
+                </a>
+
+                <a href="other.html" class="category-card reveal delay-2">
+                    <img src="img/affiche.png" alt="Other Works">
+                    <div class="category-overlay">
+                        <i class="fa-solid fa-layer-group"></i>
+                        <h3 data-key="cat_other_title">Other Works</h3>
+                        <p data-key="cat_other_desc">Web, Print & Montages</p>
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title reveal" data-key="contact_title">Collaboration</h2>
+            <p class="contact-text reveal" data-key="contact_text">Let's create something beautiful together.</p>
+
+            <form id="contactForm" action="contact.php" method="POST" class="reveal delay-1">
+                <div class="input-group">
+                    <input type="text" name="name" required placeholder="Name" data-placeholder="form_name">
+                </div>
+                <div class="input-group">
+                    <input type="email" name="email" required placeholder="Email" data-placeholder="form_email">
+                </div>
+                <div class="input-group">
+                    <textarea name="message" rows="5" required placeholder="Tell me about your project..."
+                        data-placeholder="form_message"></textarea>
+                </div>
+                <button type="submit" class="submit-btn">
+                    <span data-key="form_btn">Send Message</span>
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+            <div id="formMessage"></div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 V Design. Viktoriia Dehtiarova.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

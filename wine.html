@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wine Labels | Viktoriia DEHTIAROVA</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
+</head>
+<body>
+    
+    <div class="shape shape-1"></div>
+    <div class="shape shape-2"></div>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <a href="index.html"><img src="img/logo.png" alt="V Design Logo"></a>
+            </div>
+            <nav>
+                <div class="lang-switch">
+                    <button class="lang-btn" onclick="setLanguage('en')">EN</button>
+                    <span class="divider">|</span>
+                    <button class="lang-btn" onclick="setLanguage('fr')">FR</button>
+                    <span class="divider">|</span>
+                    <button class="lang-btn" onclick="setLanguage('ua')">UA</button>
+                </div>
+                <ul>
+                    <li><a href="index.html" data-key="nav_home">Home</a></li>
+                    <li><a href="wine.html" class="active-page" data-key="cat_wine_title">Wine Labels</a></li>
+                    <li><a href="photo.html" data-key="cat_photo_title">Photography</a></li>
+                    <li><a href="other.html" data-key="cat_other_title">Other</a></li>
+                    <li><a href="index.html#contact" class="btn-contact" data-key="nav_contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="page-header">
+        <div class="container">
+            <a href="index.html" class="back-link"><i class="fa-solid fa-arrow-left"></i> <span data-key="btn_back">Back to Home</span></a>
+            <h1 class="fade-in" data-key="page_wine_title">Wine Label Design</h1>
+            <p class="fade-in delay-1" data-key="page_wine_subtitle">Elegant designs for French winemakers</p>
+        </div>
+    </section>
+
+    <section class="portfolio-section" style="padding-top: 0;">
+        <div class="container">
+            <div class="gallery-grid">
+                
+                <div class="gallery-item reveal">
+                    <div class="placeholder-content">
+                        <i class="fa-solid fa-wine-bottle"></i>
+                        <h3>Riesling 2023</h3>
+                    </div>
+                </div>
+                
+                <div class="gallery-item reveal delay-1">
+                    <div class="placeholder-content">
+                        <i class="fa-solid fa-wine-glass"></i>
+                        <h3>Chateau Project</h3>
+                    </div>
+                </div>
+
+                </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 V Design. Viktoriia Dehtiarova.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
